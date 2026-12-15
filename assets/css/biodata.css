@@ -1,0 +1,28 @@
+/* Standalone bio-data page: personal details only, without portfolio navigation or footer. */
+:root{--paper:#f7f4ed;--card:#fffdf8;--ink:#172a2a;--muted:#68736e;--line:#deddd4;--accent:#c65d3e;--accent-dark:#974329;--display:'Manrope','DM Sans',Arial,sans-serif;--sans:'DM Sans',Arial,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-width:320px;background:#e8e6de;color:var(--ink);font:15px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.bio-sheet{width:min(900px,calc(100% - 40px));margin:54px auto;padding:clamp(22px,5vw,52px);background:var(--paper);box-shadow:0 22px 70px #24302a1c}
+.bio-heading{padding:0 0 26px;border-bottom:1px solid var(--line)}
+.bio-eyebrow,.bio-kicker{margin:0 0 10px;color:var(--accent-dark);font:700 9px/1.4 var(--display);letter-spacing:1.6px}
+.bio-eyebrow{display:flex;align-items:center;gap:9px}
+.bio-eyebrow span{display:inline-block;width:20px;height:2px;background:var(--accent)}
+.bio-heading h1{margin:0;color:var(--ink);font:800 clamp(36px,7vw,54px)/1.1 var(--display);letter-spacing:-2.5px}
+.bio-heading>p:last-child{margin:9px 0 0;color:var(--muted);font-size:13px}
+.bio-card{margin-top:26px;padding:clamp(20px,4vw,34px);background:var(--card);border:1px solid #e9e5db}
+.bio-intro{padding-bottom:21px;border-bottom:1px solid var(--line)}
+.bio-kicker{margin-bottom:5px;color:var(--muted)}
+.bio-intro h2{margin:0;font:750 24px/1.3 var(--display);letter-spacing:-.7px}
+.bio-intro>p:last-child{max-width:560px;margin:6px 0 0;color:var(--muted);font-size:13px}
+.bio-fields{margin:10px 0 0}
+.bio-fields>div{display:grid;grid-template-columns:minmax(145px,.6fr) minmax(0,1.4fr);gap:18px;padding:12px 0;border-bottom:1px solid var(--line)}
+.bio-fields>div:last-child{border-bottom:0}
+.bio-fields dt{color:#758078;font:650 11px/1.6 var(--display)}
+.bio-fields dd{margin:0;overflow-wrap:anywhere;font-size:12px}
+.bio-fields dd a{color:var(--accent-dark);text-decoration:underline;text-decoration-color:#c65d3e6b;text-underline-offset:3px}
+.bio-fields dd a:hover{color:var(--ink)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:600px){.bio-sheet{width:100%;margin:0;padding:28px 19px;min-height:100vh;box-shadow:none}.bio-heading{padding-bottom:21px}.bio-card{margin-top:19px;padding:18px 15px}.bio-fields>div{grid-template-columns:1fr;gap:2px;padding:10px 0}.bio-fields dt{font-size:10px}.bio-fields dd{font-size:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
