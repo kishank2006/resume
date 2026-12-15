@@ -26,15 +26,15 @@ Then visit <http://localhost:8000>. If Python isn't installed, VS Code's Live Se
 
 ## Publish this existing repository with GitHub Pages
 
-The public repository `kishank2006/Resume` already exists. Its current branch is `main`; the resume site is prepared to replace the old root contents while preserving the repository's other existing files. The root `index.html` is the resume, so the project URL opens directly to it.
+The public repository `kishank2006/resume` already exists. Its current branch is `main`; the resume site is prepared to replace the old root contents while preserving the repository's other existing files. The root `index.html` is the resume, so the project URL opens directly to it.
 
-1. Sign in to GitHub as `kishank2006` and open the repository: <https://github.com/kishank2006/Resume>.
+1. Sign in to GitHub as `kishank2006` and open the repository: <https://github.com/kishank2006/resume>.
 2. Push the prepared commit to the existing `main` branch. The local deployment checkout is `work/deploy-Resume` in the project workspace; if redoing this manually, clone the repository and copy the site files into its root before committing and pushing.
 3. In the repository, select **Settings → Pages**.
 4. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/(root)`, then click **Save**.
 5. Wait for the deployment to finish. GitHub will show the public URL in **Settings → Pages**. It should follow this project-site pattern:
 
-   `https://kishank2006.github.io/Resume/`
+   `https://kishank2006.github.io/resume/`
 
    Use the exact URL displayed in Pages settings if GitHub formats the repository path differently.
 6. Open that URL and check that the resume appears at the root, then visit `home.html` and `biodata.html` from the navigation.
