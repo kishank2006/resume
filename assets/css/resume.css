@@ -1,8 +1,10 @@
-/* Reference-inspired, text-only resume document layout. */
+/* Reference-inspired resume document layout. */
 .resume-page{background:#fff;color:#171717;font:16px/1.62 Arial,Helvetica,sans-serif}
 .resume-page .site-header{font-family:var(--sans)}
 .resume-page .resume-paper{width:min(1000px,calc(100% - 48px));margin:44px auto 72px;padding:0 0 28px}
-.resume-profile{padding:0 0 24px;border-bottom:1px solid #262626;margin-bottom:25px}
+.resume-profile{display:flex;align-items:center;gap:24px;padding:0 0 24px;border-bottom:1px solid #262626;margin-bottom:25px}
+.resume-photo{display:block;flex:0 0 128px;width:128px;height:128px;object-fit:cover;object-position:center 17%;border:2px solid #087292;border-radius:50%}
+.resume-profile-content{min-width:0;flex:1}
 .resume-profile h1{font:700 34px/1.2 Arial,Helvetica,sans-serif;letter-spacing:.2px;color:#087292;margin:0 0 12px}
 .resume-profile p{margin:3px 0;color:#171717}
 .resume-profile a{color:#0645d9}
@@ -26,5 +28,5 @@
 .resume-actions{display:flex;gap:20px;align-items:center;border-top:1px solid #262626;padding-top:20px}
 .resume-actions .text-link{color:#145c73}
 .resume-page .site-footer{font-family:var(--sans)}
-@media(max-width:620px){.resume-page .resume-paper{width:calc(100% - 38px);margin:30px auto 50px}.resume-profile h1{font-size:29px}.resume-profile p{font-size:14px;line-height:1.6}.resume-section h2{font-size:21px}.resume-page{font-size:14px;line-height:1.6}.resume-entry{display:block}.resume-entry-aside{white-space:normal;margin-top:5px}.resume-section p{text-align:left}.resume-actions{align-items:flex-start;flex-direction:column;gap:14px}}
-@media print{.resume-page .site-header,.resume-page .site-footer,.resume-page .resume-actions{display:none!important}.resume-page{font-size:11pt;line-height:1.45}.resume-page .resume-paper{width:100%;margin:0;padding:0}.resume-profile{margin-bottom:15px;padding-bottom:14px}.resume-profile h1{font-size:22pt}.resume-section{padding-bottom:12px;margin-bottom:13px;break-inside:avoid}.resume-section h2{font-size:15pt;margin-bottom:7px}.resume-section p{text-align:left}.resume-section li{margin-bottom:6px}}
+@media(max-width:620px){.resume-page .resume-paper{width:calc(100% - 38px);margin:30px auto 50px}.resume-profile{align-items:flex-start;gap:14px}.resume-photo{flex-basis:88px;width:88px;height:88px}.resume-profile h1{font-size:24px;margin-bottom:8px}.resume-profile p{font-size:12px;line-height:1.55}.resume-section h2{font-size:21px}.resume-page{font-size:14px;line-height:1.6}.resume-entry{display:block}.resume-entry-aside{white-space:normal;margin-top:5px}.resume-section p{text-align:left}.resume-actions{align-items:flex-start;flex-direction:column;gap:14px}}
+@media print{.resume-page .site-header,.resume-page .site-footer,.resume-page .resume-actions{display:none!important}.resume-page{font-size:11pt;line-height:1.45}.resume-page .resume-paper{width:100%;margin:0;padding:0}.resume-profile{margin-bottom:15px;padding-bottom:14px}.resume-photo{flex-basis:86px;width:86px;height:86px}.resume-profile h1{font-size:22pt}.resume-section{padding-bottom:12px;margin-bottom:13px;break-inside:avoid}.resume-section h2{font-size:15pt;margin-bottom:7px}.resume-section p{text-align:left}.resume-section li{margin-bottom:6px}}

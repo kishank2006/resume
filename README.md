@@ -11,6 +11,7 @@ A responsive, multi-page college Web Technology Programming Assignment 1 website
 - `assets/css/styles.css` — Shared responsive styles, layouts, animations, and print rules.
 - `assets/css/resume.css` — Reference-inspired resume layout and print styling.
 - `assets/js/main.js` — jQuery mobile navigation, scroll reveal, smooth in-page navigation, and dynamic year.
+- `assets/images/profile.jpeg` — Profile photo shown in the resume header.
 
 The resume page uses the details from the supplied resume. Review the information before publishing. Update the sample/placeholder fields and profile URLs as needed. jQuery and Google Fonts are loaded from their CDNs, so those enhancements need an internet connection; the browser still renders the site's content and local styles without them.
 
