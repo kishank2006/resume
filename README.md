@@ -9,7 +9,7 @@ A responsive, multi-page college Web Technology Programming Assignment 1 website
 - `resume.html` — Resume with education, projects, skills, and achievements. Use **Print / save as PDF** to export it.
 - `biodata.html` — Separate Bio-data page. Fields marked “Add your details” are intentionally left for you to complete.
 - `assets/css/styles.css` — Shared responsive styles, layouts, animations, and print rules.
-- `assets/css/resume.css` — Reference-inspired resume layout and print styling.
+- `assets/css/resume.css` — Custom resume layout, responsive styles, and print rules.
 - `assets/js/main.js` — jQuery mobile navigation, scroll reveal, smooth in-page navigation, and dynamic year.
 - `assets/images/profile.jpeg` — Profile photo shown in the resume header.
 
